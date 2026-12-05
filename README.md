@@ -15,7 +15,7 @@ Welcome to my GitHub profile! I'm passionate about technology, programming, Arti
 
 💻 Technical Skills
 
-- Programming: Python, JavaScript
+- Programming: Python, Javascripat 
 - Web Development: HTML, CSS
 - Database: SQLite
 - Tools: Git, GitHub, Database Browser for SQLite
