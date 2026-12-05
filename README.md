@@ -50,6 +50,14 @@ Welcome to my GitHub profile! I'm passionate about technology, programming, Arti
 📫 Connect With Me
 
 - GitHub: "Sanjana-TN" (https://github.com/Sanjana-TN)
+- 
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/sanjana-t-n-211026399/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+</p>
+
 
 ---
 
