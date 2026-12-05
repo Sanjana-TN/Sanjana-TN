@@ -1,83 +1,18 @@
-Hi 👋, I'm Sanjana TN Gowda
-
-🎓 AIML Student | 💻 Aspiring Software Developer | 🤖 AI & ML Enthusiast
-
-Welcome to my GitHub profile! I'm passionate about technology, programming, Artificial Intelligence and building innovative projects. I enjoy learning new skills and developing solutions to real-world problems.
-
-🌟 About Me
-
-- 🎓 Student specializing in Artificial Intelligence and Machine Learning.
-- 💻 Interested in Software Development and Web Development.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🔭 Currently working on a Patient Appointment Booking System.
-- 🌱 Currently learning Python, AI and Machine Learning.
-- 🤝 Interested in collaborating on AI/ML and Web Development projects.
-
-💻 Technical Skills
-
-- Programming: Python, Javascripat 
-- Web Development: HTML, CSS
-- Database: SQLite
-- Tools: Git, GitHub, Database Browser for SQLite
-- Areas of Interest: Artificial Intelligence, Machine Learning, Cybersecurity
-
-🚀 My Projects
-
-1. Patient Appointment Booking System
-
-- Developed a web-based patient appointment booking project.
-- Technologies: HTML, CSS, JavaScript and SQLite.
-
-2. CodeAlpha Cybersecurity Internship
-
-- Worked on cybersecurity internship tasks.
-- Focused on secure coding review and security practices.
-- "View GitHub Repository" (https://github.com/Sanjana-TN/CodeAlpha_cyber-security)
-
-📊 GitHub Statistics
-
-"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=Sanjana-TN&show_icons=true&theme=tokyonight)
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://ghstats.dev/api/card?username=Sanjana-TN)
-
-## 🔥 GitHub Streak
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=Sanjana-TN&theme=dark)](https://git.io/streak-stats)
+#  🧐About Me:
+🔭 Currently working on: Patient Appointment Booking System<br>👯 Looking to collaborate on: AI/ML and Web Development projects<br>🤝 Looking for help with: Full-Stack Development and Machine Learning<br>🌱 Currently learning: Artificial Intelligence and Machine Learning<br>💬 Ask me about: Python, HTML, CSS, JavaScript and SQLite<br>⚡ Fun fact: I love learning new technologies and turning ideas into projects!
 
 
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/sanjana-t-n-211026399?utm_source=share_via&utm_content=profile&utm_medium=member_android) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sanjanagowda20007@gmail.com) 
 
-## 🛠️ Tech Stack
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-
-"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjana-TN&layout=compact&theme=tokyonight)
-
-🎯 My Goals
-
-- Improve my programming skills.
-- Build real-world AI and ML projects.
-- Learn Full-Stack Development.
-- Contribute to open-source projects.
-
-📫 Connect With Me
-
-- GitHub: "Sanjana-TN" (https://github.com/Sanjana-TN)
-- 
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/sanjana-t-n-211026399/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-</p>
-
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=plastic&logo=sqlite&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Sanjana-TN&theme=highcontrast&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Sanjana-TN&theme=highcontrast&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Sanjana-TN&theme=highcontrast&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
+[![](https://komarev.com/ghpvc/?username=Sanjana-TN&icon=4&color=0)](https://visitcount.itsvg.in)
 
-✨ "Learning today, building tomorrow!"
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
