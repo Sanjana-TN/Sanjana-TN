@@ -66,8 +66,7 @@
 - Collaborated with team members to develop a project-based solution.
 - Gained experience in teamwork, problem-solving and innovation.
 - 
-
-- 
+ 
 ## 🏆 Internship Experience
 
 ### 💼 Waxie Company
