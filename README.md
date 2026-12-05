@@ -1,18 +1,90 @@
-#  🧐About Me:
-🔭 Currently working on: Patient Appointment Booking System<br>👯 Looking to collaborate on: AI/ML and Web Development projects<br>🤝 Looking for help with: Full-Stack Development and Machine Learning<br>🌱 Currently learning: Artificial Intelligence and Machine Learning<br>💬 Ask me about: Python, HTML, CSS, JavaScript and SQLite<br>⚡ Fun fact: I love learning new technologies and turning ideas into projects!
 
+<h1 align="center">Hi 👋, I'm Sanjana TN</h1>
+<h3 align="center">AI & ML Student | Python Developer | Web Developer</h3>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/sanjana-t-n-211026399?utm_source=share_via&utm_content=profile&utm_medium=member_android) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sanjanagowda20007@gmail.com) 
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=plastic&logo=sqlite&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Sanjana-TN&theme=highcontrast&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Sanjana-TN&theme=highcontrast&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Sanjana-TN&theme=highcontrast&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Sanjana-TN&label=Profile%20Views&color=blue&style=flat" alt="Profile Views"/>
+</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=Sanjana-TN&icon=4&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 👩‍💻 About Me
+
+- 🎓 Passionate Artificial Intelligence and Machine Learning student.
+- 🔭 Currently working on **Patient Appointment Booking System**.
+- 🌱 Learning **Artificial Intelligence, Machine Learning and Full-Stack Development**.
+- 👯 Interested in collaborating on **AI/ML and Web Development projects**.
+- 💬 Ask me about **Python, C, HTML, CSS, JavaScript and SQLite**.
+- ⚡ I love learning new technologies and turning ideas into real-world projects.
+
+---
+
+## 🌐 Connect With Me
+
+<p align="left">
+<a href="https://www.linkedin.com/in/sanjana-t-n-211026399/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:sanjanagowda20007@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+</p>
+
+---
+
+## 💻 Technical Skills
+
+### Programming Languages
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### Web Development
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### Database
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+
+### Tools
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+### 🏥 Patient Appointment Booking System
+- A web-based system for booking patient appointments.
+- Technologies: HTML, CSS, JavaScript and SQLite.
+- Features: Patient registration, login and appointment booking.
+
+### 🤖 AI & ML Projects
+- Interested in developing real-world AI and Machine Learning solutions.
+- Exploring Python and Machine Learning concepts.
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Sanjana-TN&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjana-TN&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
+</p>
+
+<p align="center">
+<img src="https://streak-stats.demolab.com/?user=Sanjana-TN&theme=tokyonight&hide_border=true" width="70%"/>
+</p>
+
+---
+
+## ✨ My Goal
+
+To continuously improve my technical skills, gain practical experience and build innovative projects using Artificial Intelligence, Machine Learning and Web Development.
+
+---
+
+<p align="center">
+  ⭐ <b>Thanks for visiting my GitHub profile!</b> ⭐
+</p>
