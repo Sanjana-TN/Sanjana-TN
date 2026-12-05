@@ -59,7 +59,13 @@
 - A web-based system for booking patient appointments.
 - Technologies: HTML, CSS, JavaScript and SQLite.
 - Features: Patient registration, login and appointment booking.
+## 🚀 Projects & Hackathon Experience
 
+### 🏆 MatScout – Hackathon Project
+- Participated in a hackathon with the MatScout project.
+- Collaborated with team members to develop a project-based solution.
+- Gained experience in teamwork, problem-solving and innovation.
+- 
 
 - 
 ## 🏆 Internship Experience
