@@ -1,44 +1,51 @@
-##Hi 👋, I'm Sanjana TN
+Hi 👋, I'm Sanjana TN Gowda
 
 🎓 AIML Student | 💻 Aspiring Software Developer | 🤖 AI & ML Enthusiast
 
-Welcome to my GitHub profile! I'm passionate about technology, programming, and building innovative projects. I enjoy learning new skills and exploring how technology can solve real-world problems.
+Welcome to my GitHub profile! I'm passionate about technology, programming, Artificial Intelligence and building innovative projects. I enjoy learning new skills and developing solutions to real-world problems.
 
 🌟 About Me
 
-- 🔭 Currently working on: Patient Appointment Booking System
-- 👯 Looking to collaborate on: AI/ML and Web Development projects
-- 🤝 Looking for help with: Full-Stack Development and Machine Learning
-- 🌱 Currently learning: Artificial Intelligence and Machine Learning
-- 💬 Ask me about: Python, HTML, CSS, JavaScript and SQLite
-- ⚡ Fun fact: I love learning new technologies and turning ideas into projects!
+- 🎓 Student specializing in Artificial Intelligence and Machine Learning.
+- 💻 Interested in Software Development and Web Development.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🔭 Currently working on a Patient Appointment Booking System.
+- 🌱 Currently learning Python, AI and Machine Learning.
+- 🤝 Interested in collaborating on AI/ML and Web Development projects.
 
 💻 Technical Skills
 
-- Programming: Python, 
-- Web Development: HTML, CSS, JavaScript
+- Programming: Python, JavaScript
+- Web Development: HTML, CSS
 - Database: SQLite
-- Tools: Git, GitHub, VS Code
-- Domain: Artificial Intelligence and Machine Learning
+- Tools: Git, GitHub, Database Browser for SQLite
+- Areas of Interest: Artificial Intelligence, Machine Learning, Cybersecurity
 
 🚀 My Projects
 
 1. Patient Appointment Booking System
 
-- Developed a web-based appointment booking system.
+- Developed a web-based patient appointment booking project.
 - Technologies: HTML, CSS, JavaScript and SQLite.
 
 2. CodeAlpha Cybersecurity Internship
 
-- Worked on cybersecurity-related internship tasks.
-- Focused on secure coding review and security awareness.
+- Worked on cybersecurity internship tasks.
+- Focused on secure coding review and security practices.
+- "View GitHub Repository" (https://github.com/Sanjana-TN/CodeAlpha_cyber-security)
+
+📊 GitHub Statistics
+
+"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=Sanjana-TN&show_icons=true&theme=tokyonight)
+
+"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjana-TN&layout=compact&theme=tokyonight)
 
 🎯 My Goals
 
 - Improve my programming skills.
-- Build real-world AI/ML projects.
+- Build real-world AI and ML projects.
+- Learn Full-Stack Development.
 - Contribute to open-source projects.
-- Become a skilled software developer.
 
 📫 Connect With Me
 
@@ -46,21 +53,4 @@ Welcome to my GitHub profile! I'm passionate about technology, programming, and 
 
 ---
 
-⭐ "Keep Learning, Keep Building, Keep Growing!"
-
-Thanks for visiting my profile! 😊
-
-<!--
-**Sanjana-TN/Sanjana-TN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+✨ "Learning today, building tomorrow!"
