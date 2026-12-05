@@ -46,13 +46,7 @@ Welcome to my GitHub profile! I'm passionate about technology, programming, Arti
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=Sanjana-TN&theme=dark)](https://git.io/streak-stats)
 
-## 💻 Most Used Languages
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjana-TN&layout=compact&theme=dark)
-
-## 👀 Profile Visitors
-
-![Profile Views](https://komarev.com/ghpvc/?username=Sanjana-TN&color=blue&style=flat)
 
 ## 🛠️ Tech Stack
 
