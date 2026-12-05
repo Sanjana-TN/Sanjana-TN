@@ -60,9 +60,32 @@
 - Technologies: HTML, CSS, JavaScript and SQLite.
 - Features: Patient registration, login and appointment booking.
 
-### 🤖 AI & ML Projects
-- Interested in developing real-world AI and Machine Learning solutions.
-- Exploring Python and Machine Learning concepts.
+
+- 
+## 🏆 Internship Experience
+
+### 💼 Waxie Company
+- Duration: 1 Month
+- Completed a one-month internship at Waxie Company.
+- Gained practical industry experience and professional exposure.
+
+### 🔐 CodeAlpha – Cybersecurity Internship
+- Successfully completed all 3 internship tasks.
+- Gained hands-on experience in cybersecurity and security awareness.
+
+**Completed Projects:**
+
+- ✅ **Task 1: Basic Network Sniffer**
+  - Explored network traffic monitoring and packet analysis.
+
+- ✅ **Task 2: Phishing Awareness Training**
+  - Learned to identify phishing attacks and understand cybersecurity awareness.
+
+- ✅ **Task 3: Secure Coding Review**
+  - Reviewed application code for security vulnerabilities.
+  - Documented findings and remediation recommendations.
+  - Learned secure coding practices.
+  - 
 
 ---
 
