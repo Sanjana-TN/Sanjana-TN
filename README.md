@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi 👋, I'm Sanjana TN</h1>
+<h1 align="center">Hi👋, I'm Sanjana TN</h1>
 <h3 align="center">AI & ML Student | Python Developer | Web Developer</h3>
 
 <p align="center">
@@ -65,7 +65,7 @@
 - Participated in a hackathon with the MatScout project.
 - Collaborated with team members to develop a project-based solution.
 - Gained experience in teamwork, problem-solving and innovation.
-- 
+  
  
 ## 🏆 Internship Experience
 
